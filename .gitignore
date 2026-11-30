@@ -1,0 +1,7 @@
+make_video/content_video.mp4
+make_video/content_audio.wav
+make_video/content.mp4
+make_video/card.mp4
+make_video/final.mp4
+make_video/*.png
+out/
